@@ -1,3 +1,10 @@
+# TalentLens AI – Resume Screener
+
+🚀 **Live Demo:** https://your-render-link.onrender.com
+
+An AI-powered resume screening application that analyzes resumes,
+detects domains, scores candidates, and suggests improvements.
+
 # TalentLens AI - Multi-Industry Resume Screener
 
 Flask web app that reads PDF/DOCX resumes, auto-detects the candidate's industry (10 domains), scores each resume out of 100,

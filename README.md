@@ -1,6 +1,6 @@
 # TalentLens AI – Resume Screener
 
-🚀 **Live Demo:** https://your-render-link.onrender.com
+🚀 **Live Demo:** https://talentlens-ai-zjgh.onrender.com/
 
 An AI-powered resume screening application that analyzes resumes,
 detects domains, scores candidates, and suggests improvements.
